@@ -1,0 +1,2 @@
+pydantic-ai
+pydantic>=2.7
